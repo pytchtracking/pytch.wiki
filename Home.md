@@ -6,7 +6,7 @@ For install instructions, please see `README.md`.
 ## Graphical User Interface (GUI)
 Right after the program start, a startup menu opens:
 
-<img src="https://raw.githubusercontent.com/pytchtracking/pytch/joss/pictures/menu.png" width="500">
+<img src="https://raw.githubusercontent.com/pytchtracking/pytch/joss/pictures/menu.png" width="300">
 
 Here, user is asked to specify the soundcard, input channels, sampling rate, and window size for processing. Furthermore, the user can choose to store the recorded audio and the F0 trajectories on disk. These configuration choices are required to initialize the audio processing module and the main GUI, which is loaded when the user clicks "ok". A screenshot of the main GUI which opens after successful initialization is shown in the following figure:
 
