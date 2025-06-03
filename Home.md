@@ -1,11 +1,11 @@
-**`pytch` v2: A Real-Time Monitoring Tool For Polyphonic Singing Performances**
+# `pytch` v2: A Real-Time Monitoring Tool For Polyphonic Singing Performances
 
-# Abstract
+## Abstract
 `pytch` is an interactive Python tool with a graphical user interface (GUI) designed to record, process, and visualize multiple singing voices in real time. The GUI displays vocal spectra and estimated F0 trajectories for all singers, as well as the harmonic intervals between them. Additionally, users can adjust visual and algorithmic parameters interactively to accommodate different input devices, microphone signals, singing styles, and use cases.
 
 For install instructions, please see `README.md`.
 
-# Graphical User Interface (GUI)
+## Graphical User Interface (GUI)
 Right after the program start, a startup menu opens in which the user is asked to specify the soundcard, input channels, sampling rate, and window size for processing (see Figure \autoref{fig:menu}). Furthermore, the user can choose to store the recorded audio and the F0 trajectories on disk.
 
 ![`pytch` startup menu.\label{fig:menu}](https://raw.githubusercontent.com/pytchtracking/pytch/joss/pictures/menu.png){ width=50% }
